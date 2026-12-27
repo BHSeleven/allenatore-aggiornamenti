@@ -1,10 +1,18 @@
 {
- "codice": 17,
- "versione": "0.14",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.14.apk",
- "byte": 25820025,
- "sha256": "43c1b9e4a86d85880c86553c492ffb989ff0b204f83c20cc52ce70990291b02c",
+ "codice": 18,
+ "versione": "0.15",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.15.apk",
+ "byte": 25820305,
+ "sha256": "61c2165acabfc16635281683f9b17903622ca4dc3d4aac8789d4c4fe0753c254",
  "novita": [
+  {
+   "v": "0.15",
+   "data": "2026-12-27",
+   "voci": [
+    "**Le escursioni non contano più come lungo**: dopo una gita di 3 ore il lungo in bici della settimana resta nel piano.",
+    "In Opzioni, **Escursioni e camminate**: scegli se contarle con il trail, a parte o per niente."
+   ]
+  },
   {
    "v": "0.14",
    "data": "2026-12-27",
@@ -97,16 +105,6 @@
     "**Pulsanti \"i\"** accanto alle sezioni meno immediate e a tutti i grafici.",
     "**Copia dei dati** su un file, da riprendere quando cambi telefono o reinstalli l'app.",
     "Corretto: \"Torna alla proposta dell'app\" restava visibile anche quando non serviva."
-   ]
-  },
-  {
-   "v": "0.5",
-   "data": "2026-12-24",
-   "voci": [
-    "**Preferisco fare altro**: scegli tu bici, rulli, corsa o trail e per quanto tempo.",
-    "**Tasche**: cosa portare, quando mangiare e quanta acqua serve.",
-    "**Com'è andata?**: racconti l'allenamento, serve al riepilogo della domenica.",
-    "In Opzioni: prodotti e cibi, borracce, abbigliamento, giorni diversi dal solito e impegni fissi."
    ]
   }
  ]
