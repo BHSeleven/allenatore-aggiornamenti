@@ -1,10 +1,18 @@
 {
- "codice": 16,
- "versione": "0.13",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.13.apk",
- "byte": 25819901,
- "sha256": "25cf2debda9cf1a8923bc22b0f68df137c7aabbf795a6e7ecc63d2926a697e79",
+ "codice": 17,
+ "versione": "0.14",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.14.apk",
+ "byte": 25820025,
+ "sha256": "43c1b9e4a86d85880c86553c492ffb989ff0b204f83c20cc52ce70990291b02c",
  "novita": [
+  {
+   "v": "0.14",
+   "data": "2026-12-27",
+   "voci": [
+    "**Piano della sera più chiaro**: se con il verde e con il giallo la seduta è la stessa, la leggi una volta sola.",
+    "Se con una **prontezza da 75** in su la seduta cambia, il piano ti dice già la sera quale diventa."
+   ]
+  },
   {
    "v": "0.13",
    "data": "2026-12-26",
@@ -99,16 +107,6 @@
     "**Tasche**: cosa portare, quando mangiare e quanta acqua serve.",
     "**Com'è andata?**: racconti l'allenamento, serve al riepilogo della domenica.",
     "In Opzioni: prodotti e cibi, borracce, abbigliamento, giorni diversi dal solito e impegni fissi."
-   ]
-  },
-  {
-   "v": "0.3.1",
-   "data": "2026-12-24",
-   "voci": [
-    "Semaforo e prontezza anche per i mesi passati.",
-    "**Notti che dipendono da me**: una serata storta non sporca più la tua normalità.",
-    "Lo storico si completa da solo dopo il primo briefing.",
-    "Corrette le linee spezzate nei grafici."
    ]
   }
  ]
