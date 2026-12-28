@@ -1,10 +1,18 @@
 {
- "codice": 19,
- "versione": "0.16",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.16.apk",
- "byte": 25820661,
- "sha256": "352e6578baccd86b98531091ee0c7ff3a7a733aeaac928a06eee7734dbadb435",
+ "codice": 20,
+ "versione": "0.17",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.17.apk",
+ "byte": 25821245,
+ "sha256": "1d8008ff5190141641f0d709357f75541f06a7ef7cffcdec3b3746e20b70b2da",
  "novita": [
+  {
+   "v": "0.17",
+   "data": "2026-12-28",
+   "voci": [
+    "**Non riesco a farla**: in Oggi, se hai poco tempo o la seduta non ti va bene, l'app te ne trova un'altra e aggiorna l'orologio.",
+    "Con **Preferisco fare altro** continui invece a scegliere tu cosa fare. I due pulsanti ora stanno sopra il briefing."
+   ]
+  },
   {
    "v": "0.16",
    "data": "2026-12-27",
@@ -92,16 +100,6 @@
     "Se scegli tu la seduta, viene rimandata all'orologio anche quando è uguale a prima.",
     "Lungo in bici fino a 3 ore nei giorni migliori, anche nei festivi e nei giorni diversi dal solito.",
     "Corretto: in una settimana da alleggerire il briefing poteva indicare una durata diversa da quella sull'orologio."
-   ]
-  },
-  {
-   "v": "0.7",
-   "data": "2026-12-24",
-   "voci": [
-    "**Le mie uscite lunghe**: in Opzioni decidi da quanti minuti un'uscita è un lungo. Si parte da 110 in bici e 90 a piedi.",
-    "In \"Preferisco fare altro\" il giro in bici diventa un lungo da 2 ore in su, come nel piano.",
-    "Sui rulli, una volta a settimana nei giorni migliori: blocchi a tempo o in sweet spot, con i tuoi watt o con il battito.",
-    "Bici Z2 con riscaldamento più corto: più minuti di Z2 vera."
    ]
   }
  ]
