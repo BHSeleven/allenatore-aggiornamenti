@@ -1,10 +1,18 @@
 {
- "codice": 20,
- "versione": "0.17",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.17.apk",
- "byte": 25821245,
- "sha256": "1d8008ff5190141641f0d709357f75541f06a7ef7cffcdec3b3746e20b70b2da",
+ "codice": 21,
+ "versione": "0.18",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.18.apk",
+ "byte": 25821289,
+ "sha256": "444ea791b27c371515227fdbdbc62f57da54f3eea7de89dcfc208410316d56ef",
  "novita": [
+  {
+   "v": "0.18",
+   "data": "2026-12-29",
+   "voci": [
+    "La **seduta del giorno** ora sta in un riquadro verde, più grande del resto: la trovi subito, in Oggi e in Domani.",
+    "**Aggiornamenti**: l'app li cerca ogni volta che la apri e la finestra compare davvero. Prima poteva non uscire."
+   ]
+  },
   {
    "v": "0.17",
    "data": "2026-12-28",
@@ -89,17 +97,6 @@
     "**Prova della soglia aerobica**: si prenota in Opzioni e dice se la tua Z2 di corsa può essere più alta.",
     "Nel lungo in bici l'orologio guida con il **battito**; i watt restano scritti come riferimento.",
     "Un'uscita lunga divisa in due attività ora conta come un lungo solo."
-   ]
-  },
-  {
-   "v": "0.8",
-   "data": "2026-12-25",
-   "voci": [
-    "Se al mattino la seduta cambia, l'app lo dice e ti ricorda di **sincronizzare di nuovo l'orologio**.",
-    "In Opzioni puoi **spegnere l'invio all'orologio** senza togliere le chiavi.",
-    "Se scegli tu la seduta, viene rimandata all'orologio anche quando è uguale a prima.",
-    "Lungo in bici fino a 3 ore nei giorni migliori, anche nei festivi e nei giorni diversi dal solito.",
-    "Corretto: in una settimana da alleggerire il briefing poteva indicare una durata diversa da quella sull'orologio."
    ]
   }
  ]
