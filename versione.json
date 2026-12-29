@@ -1,10 +1,24 @@
 {
- "codice": 21,
- "versione": "0.18",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.18.apk",
- "byte": 25821289,
- "sha256": "444ea791b27c371515227fdbdbc62f57da54f3eea7de89dcfc208410316d56ef",
+ "codice": 23,
+ "versione": "0.20",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.20.apk",
+ "byte": 25644835,
+ "sha256": "af908cc90b440a56177485a872a64aa59903f4b670d0019935f5138000551301",
  "novita": [
+  {
+   "v": "0.20",
+   "data": "2026-12-29",
+   "voci": [
+    "**Scegli i colori**: in Opzioni, Aspetto, cambi lo sfondo, il banner in alto e il banner della seduta del giorno. Si vedono subito."
+   ]
+  },
+  {
+   "v": "0.19",
+   "data": "2026-12-29",
+   "voci": [
+    "**Aggiornamenti dal browser**: l'app ti avvisa come prima, ma il file lo scarica il browser e lo apri tu. L'app non chiede più il permesso di installare."
+   ]
+  },
   {
    "v": "0.18",
    "data": "2026-12-29",
@@ -71,32 +85,6 @@
    "voci": [
     "**Zone e watt** ora si leggono soltanto: l'app li prende da Garmin e ti dice da dove arrivano.",
     "Se un numero non torna basta correggere la soglia. Le altre caselle restano nascoste finché non servono."
-   ]
-  },
-  {
-   "v": "0.10",
-   "data": "2026-12-25",
-   "voci": [
-    "Nuova pagina **Schede**: come si fa ogni allenamento, con le tue zone e i tuoi watt, più riscaldamenti, forza, yoga e respirazione.",
-    "Nella stessa pagina, **Alimenti**: cosa mangiare nei giorni leggeri e in quelli pesanti.",
-    "Sotto tutte e due puoi scrivere **le tue note**.",
-    "Dalla seduta sull'orologio, **Come si fa** apre la scheda giusta.",
-    "**Attività tue**: aggiungi sci alpinismo, arrampicata o quello che fai, e contano nel carico.",
-    "In \"Quanto tempo ho\" scegli **dove sei in ogni fascia** e puoi mettere impegni di un giorno solo.",
-    "Puoi segnare **la notte che arriva** prima di dormire, con una nota.",
-    "**Aspetto** chiaro o scuro, da Opzioni."
-   ]
-  },
-  {
-   "v": "0.9",
-   "data": "2026-12-25",
-   "voci": [
-    "Dopo l'invio l'app **controlla su intervals.icu** che la seduta ci sia davvero, e scrive a che ora l'ha mandata.",
-    "Se un'altra app l'ha sostituita, te lo dice al briefing.",
-    "Nuovo pulsante **Rimanda all'orologio**.",
-    "**Prova della soglia aerobica**: si prenota in Opzioni e dice se la tua Z2 di corsa può essere più alta.",
-    "Nel lungo in bici l'orologio guida con il **battito**; i watt restano scritti come riferimento.",
-    "Un'uscita lunga divisa in due attività ora conta come un lungo solo."
    ]
   }
  ]
