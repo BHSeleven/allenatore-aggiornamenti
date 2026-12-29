@@ -1,10 +1,20 @@
 {
- "codice": 23,
- "versione": "0.20",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.20.apk",
- "byte": 25644835,
- "sha256": "af908cc90b440a56177485a872a64aa59903f4b670d0019935f5138000551301",
+ "codice": 24,
+ "versione": "0.21",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.21.apk",
+ "byte": 25645139,
+ "sha256": "8fff33c6ac3a4b5ab7a232d2df8b552ec0409b10e32df441490e1d57e981ea90",
  "novita": [
+  {
+   "v": "0.21",
+   "data": "2026-12-29",
+   "voci": [
+    "Nuovi attrezzi nei tuoi luoghi: **smart bike** (come la NEO Bike) e **spinning o cyclette**. Con lo spinning la seduta va a battito, perché di solito mancano i watt.",
+    "Il disegno accanto alla seduta ora è giusto: 🚴 per la bici, 🏃 per la corsa.",
+    "Pedali solo al chiuso? In **I miei luoghi** puoi dirlo: l'app non ti propone più uscite in bici all'aperto.",
+    "La pagina **Tasche** avvisa se stai ancora usando i prodotti di esempio."
+   ]
+  },
   {
    "v": "0.20",
    "data": "2026-12-29",
@@ -77,14 +87,6 @@
     "**I miei luoghi**: crei tu i posti in cui ti alleni (casa, palestra, parco) e scegli gli attrezzi di ognuno.",
     "Una sola seduta di forza, **F-FORZA**: gli esercizi cambiano con quello che c'è nel luogo, anche solo a corpo libero.",
     "Casa e lavoro che avevi già impostato restano: puoi cambiare nome e attrezzi."
-   ]
-  },
-  {
-   "v": "0.11",
-   "data": "2026-12-25",
-   "voci": [
-    "**Zone e watt** ora si leggono soltanto: l'app li prende da Garmin e ti dice da dove arrivano.",
-    "Se un numero non torna basta correggere la soglia. Le altre caselle restano nascoste finché non servono."
    ]
   }
  ]
