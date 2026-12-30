@@ -1,10 +1,20 @@
 {
- "codice": 24,
- "versione": "0.21",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.21.apk",
- "byte": 25645139,
- "sha256": "8fff33c6ac3a4b5ab7a232d2df8b552ec0409b10e32df441490e1d57e981ea90",
+ "codice": 25,
+ "versione": "0.22",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.22.apk",
+ "byte": 25662979,
+ "sha256": "cea4e2277461117dee198c79f46121ae46d06362ac1e0bf727b241a615b3e961",
  "novita": [
+  {
+   "v": "0.22",
+   "data": "2026-12-30",
+   "voci": [
+    "**Di che giorno è**: accanto a semaforo, prontezza, briefing e grafici ora c'è sempre il giorno del dato.",
+    "Se il dato **non è di oggi** lo vedi in grigio, con scritto cosa fare per aggiornarlo.",
+    "Usi un **Garmin Edge** insieme all'orologio? La stessa uscita registrata due volte ora conta una volta sola.",
+    "**Allenatore sul PC**: una pagina da aprire nel browser del computer, con grafici e schede su schermo grande. Come si fa: nel Manuale, capitolo **Sul computer**."
+   ]
+  },
   {
    "v": "0.21",
    "data": "2026-12-29",
@@ -78,15 +88,6 @@
     "Gli esercizi arrivano dagli attrezzi del luogo: con i **kettlebell** trovi goblet squat e swing.",
     "Nuovo attrezzo: la **rotella**. Per i kettlebell puoi scrivere i pesi, per esempio \"6 e 12 kg\".",
     "**Addome e schiena** (F-CORE) usa rotella, TRX e sbarra dove ci sono."
-   ]
-  },
-  {
-   "v": "0.12",
-   "data": "2026-12-25",
-   "voci": [
-    "**I miei luoghi**: crei tu i posti in cui ti alleni (casa, palestra, parco) e scegli gli attrezzi di ognuno.",
-    "Una sola seduta di forza, **F-FORZA**: gli esercizi cambiano con quello che c'è nel luogo, anche solo a corpo libero.",
-    "Casa e lavoro che avevi già impostato restano: puoi cambiare nome e attrezzi."
    ]
   }
  ]
