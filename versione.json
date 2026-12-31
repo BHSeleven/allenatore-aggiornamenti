@@ -1,10 +1,18 @@
 {
- "codice": 25,
- "versione": "0.22",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.22.apk",
- "byte": 25662979,
- "sha256": "cea4e2277461117dee198c79f46121ae46d06362ac1e0bf727b241a615b3e961",
+ "codice": 26,
+ "versione": "0.23",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.23.apk",
+ "byte": 25663499,
+ "sha256": "88abd7b97d12b188461395b008b6c0deeff9c9babff76cb45fe6bf502353d438",
  "novita": [
+  {
+   "v": "0.23",
+   "data": "2026-12-31",
+   "voci": [
+    "**I miei dispositivi**: in Opzioni, Il mio profilo, scegli cosa porti la notte, cosa usi per correre e cosa usi in bici. L'app li chiama con il loro nome, per esempio \"Sincronizza Venu 4\".",
+    "Hai un **Edge**? Le sedute in bici ti ricordano di sincronizzare quello, la notte resta all'orologio."
+   ]
+  },
   {
    "v": "0.22",
    "data": "2026-12-30",
@@ -77,17 +85,6 @@
    "voci": [
     "**Piano della sera più chiaro**: se con il verde e con il giallo la seduta è la stessa, la leggi una volta sola.",
     "Se con una **prontezza da 75** in su la seduta cambia, il piano ti dice già la sera quale diventa."
-   ]
-  },
-  {
-   "v": "0.13",
-   "data": "2026-12-26",
-   "voci": [
-    "**Aggiornamenti dall'app**: quando esce una versione nuova te lo dice una finestra, con le novità. La scarichi e la installi da lì.",
-    "**Forza più completa**: ogni scheda ha gambe, catena posteriore, due tirate, spinta e un minuto di cardio, con il core in fondo.",
-    "Gli esercizi arrivano dagli attrezzi del luogo: con i **kettlebell** trovi goblet squat e swing.",
-    "Nuovo attrezzo: la **rotella**. Per i kettlebell puoi scrivere i pesi, per esempio \"6 e 12 kg\".",
-    "**Addome e schiena** (F-CORE) usa rotella, TRX e sbarra dove ci sono."
    ]
   }
  ]
