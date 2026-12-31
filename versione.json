@@ -1,10 +1,20 @@
 {
- "codice": 26,
- "versione": "0.23",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.23.apk",
- "byte": 25663499,
- "sha256": "88abd7b97d12b188461395b008b6c0deeff9c9babff76cb45fe6bf502353d438",
+ "codice": 27,
+ "versione": "0.24",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.24.apk",
+ "byte": 25664719,
+ "sha256": "720a76320187a1f5c75fc75b699aeb8334aa5ba77fbe0d4d1ea4b5c3381c1f29",
  "novita": [
+  {
+   "v": "0.24",
+   "data": "2026-12-31",
+   "voci": [
+    "**In bici anche con l'orologio**: in I miei dispositivi puoi scegliere un ciclocomputer o un orologio qualsiasi, anche diverso da quello con cui corri.",
+    "**Fascia cardio**: scegli la tua, Garmin o di un'altra marca. La trovi scritta accanto alla seduta e nel briefing.",
+    "**Dinamiche di corsa** in Grafici: contatto a terra, passo, rapporto verticale e bilanciamento, se la tua fascia li misura. Servono almeno 8 corse in 90 giorni.",
+    "**Salite brevi**: i watt sull'orologio sono la media di 10 secondi e saltano meno. Nel recupero il battito non suona più: se hai la potenza di corsa c'è solo un tetto, puoi anche camminare."
+   ]
+  },
   {
    "v": "0.23",
    "data": "2026-12-31",
@@ -77,14 +87,6 @@
    "voci": [
     "**Le escursioni non contano più come lungo**: dopo una gita di 3 ore il lungo in bici della settimana resta nel piano.",
     "In Opzioni, **Escursioni e camminate**: scegli se contarle con il trail, a parte o per niente."
-   ]
-  },
-  {
-   "v": "0.14",
-   "data": "2026-12-27",
-   "voci": [
-    "**Piano della sera più chiaro**: se con il verde e con il giallo la seduta è la stessa, la leggi una volta sola.",
-    "Se con una **prontezza da 75** in su la seduta cambia, il piano ti dice già la sera quale diventa."
    ]
   }
  ]
