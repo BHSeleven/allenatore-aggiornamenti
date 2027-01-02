@@ -1,10 +1,18 @@
 {
- "codice": 27,
- "versione": "0.24",
- "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.24.apk",
- "byte": 25664719,
- "sha256": "720a76320187a1f5c75fc75b699aeb8334aa5ba77fbe0d4d1ea4b5c3381c1f29",
+ "codice": 28,
+ "versione": "0.25",
+ "url": "https://raw.githubusercontent.com/BHSeleven/allenatore-aggiornamenti/main/AllenatoreAmici-0.25.apk",
+ "byte": 25664903,
+ "sha256": "e19af3229cae0bcf22f7163ae1ad23f032d3bb73cce146599c8bc20dce06fc21",
  "novita": [
+  {
+   "v": "0.25",
+   "data": "2027-01-02",
+   "voci": [
+    "**Forza registrata come Cardio**: se nel nome dell'attività su Garmin scrivi **[F-FORZA]**, l'app la conta come forza.",
+    "**Niente forza quando sei stanco per l'allenamento**: il briefing lo dice e la propone quando hai recuperato."
+   ]
+  },
   {
    "v": "0.24",
    "data": "2026-12-31",
@@ -79,14 +87,6 @@
    "voci": [
     "**Aggiornamenti più semplici**: dopo lo scaricamento si apre subito l'installazione. Funziona anche sui telefoni che chiedono il permesso ogni volta.",
     "**Com'è andata?** ora sta in cima a Oggi finché non rispondi. Poi si chiude e scende sotto il briefing."
-   ]
-  },
-  {
-   "v": "0.15",
-   "data": "2026-12-27",
-   "voci": [
-    "**Le escursioni non contano più come lungo**: dopo una gita di 3 ore il lungo in bici della settimana resta nel piano.",
-    "In Opzioni, **Escursioni e camminate**: scegli se contarle con il trail, a parte o per niente."
    ]
   }
  ]
